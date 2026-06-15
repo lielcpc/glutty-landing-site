@@ -26,6 +26,10 @@ html {
   scroll-behavior: smooth;
 }
 
+html[dir="ltr"] {
+  direction: ltr;
+}
+
 body {
   margin: 0;
   background:
@@ -212,6 +216,44 @@ svg {
   box-shadow: 0 12px 28px rgba(49, 66, 44, 0.2);
 }
 
+.nav-actions {
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.language-toggle {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+}
+
+.language-toggle button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 900;
+  min-height: 36px;
+  padding: 0 12px;
+  transition: background 180ms ease-out, color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+.language-toggle button[aria-pressed="true"] {
+  background: var(--green);
+  box-shadow: 0 8px 20px rgba(49, 66, 44, 0.16);
+  color: #fff;
+}
+
 .hero {
   min-height: 940px;
   overflow: hidden;
@@ -303,6 +345,22 @@ svg {
   transform: rotate(4deg);
   width: 290px;
   z-index: 1;
+}
+
+html[dir="ltr"] .hero-bg::before {
+  background:
+    linear-gradient(240deg, rgba(255, 249, 244, 0.04), rgba(255, 249, 244, 0.84) 43%, rgba(255, 249, 244, 0.98) 72%),
+    linear-gradient(0deg, rgba(255, 249, 244, 1), rgba(255, 249, 244, 0) 28%);
+}
+
+html[dir="ltr"] .hero-shot-main {
+  left: auto;
+  right: max(24px, calc((100vw - 1180px) / 2 + 40px));
+}
+
+html[dir="ltr"] .hero-shot-alt {
+  left: auto;
+  right: max(230px, calc((100vw - 1180px) / 2 + 260px));
 }
 
 .hero-content {
@@ -829,6 +887,19 @@ svg {
   font-weight: 900;
 }
 
+.legal-topbar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+html[dir="ltr"] .legal-card ul {
+  padding-left: 24px;
+  padding-right: 0;
+}
+
 :focus-visible {
   outline: 3px solid rgba(197, 154, 74, 0.75);
   outline-offset: 4px;
@@ -841,6 +912,10 @@ svg {
 
   .nav {
     grid-template-columns: 1fr auto;
+  }
+
+  .nav-actions {
+    gap: 8px;
   }
 
   .nav-links {
@@ -921,6 +996,12 @@ svg {
   .nav-cta {
     min-height: 42px;
     padding: 0 14px;
+  }
+
+  .language-toggle button {
+    font-size: 12px;
+    min-height: 34px;
+    padding: 0 9px;
   }
 
   .nav-cta span {
