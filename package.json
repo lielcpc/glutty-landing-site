@@ -1,0 +1,23 @@
+{
+  "name": "landing-site",
+  "version": "1.0.0",
+  "description": "Static landing site for Glutty by Mor.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lielcpc/glutty-landing-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lielcpc/glutty-landing-site/issues"
+  },
+  "homepage": "https://github.com/lielcpc/glutty-landing-site#readme",
+  "devDependencies": {
+    "gsap": "^3.15.0"
+  }
+}

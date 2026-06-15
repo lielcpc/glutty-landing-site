@@ -21,6 +21,12 @@
   </head>
   <body>
     <a class="skip-link" href="#main">דלגו לתוכן</a>
+    <div class="site-loader" aria-hidden="true">
+      <div class="loader-panel"></div>
+      <div class="loader-brand">
+        <img src="assets/brand/logo.png" alt="" />
+      </div>
+    </div>
 
     <header class="site-header">
       <nav class="nav shell" aria-label="ניווט ראשי">
@@ -45,25 +51,33 @@
 
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
+        <div class="ambient-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
         <div class="hero-bg" aria-hidden="true">
           <img class="hero-shot hero-shot-main" src="assets/screens/iphone-home.png" alt="" />
           <img class="hero-shot hero-shot-alt" src="assets/screens/iphone-shopping.png" alt="" />
           <div class="hero-wash"></div>
         </div>
 
-        <div class="shell hero-content">
-          <p class="kicker">
+        <div class="shell hero-content" data-hero>
+          <p class="kicker" data-animate="fade-up">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 3c1.7 3.8 3.9 6 8 7-4.1 1-6.3 3.2-8 7-1.7-3.8-3.9-6-8-7 4.1-1 6.3-3.2 8-7Z" />
             </svg>
             מתכונים ללא גלוטן, בעברית
           </p>
-          <h1 id="hero-title">Glutty by Mor</h1>
-          <p class="hero-lede">
+          <h1 id="hero-title" data-animate="hero-title">
+            <span>Glutty</span>
+            <span>by Mor</span>
+          </h1>
+          <p class="hero-lede" data-animate="fade-up">
             אפליקציה יפה ונוחה למציאת מתכונים ללא גלוטן, שמירת מועדפים, דירוגים, תמונות קהילה
             ורשימות קניות שמתאימות למתכונים שבחרתם.
           </p>
-          <div class="hero-actions" aria-label="קישורי הורדה">
+          <div class="hero-actions" aria-label="קישורי הורדה" data-animate="fade-up">
             <a class="store-button store-button-primary" href="https://apps.apple.com/app/id6780252320" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M16.5 3.5c-.9.1-1.9.6-2.5 1.3-.6.7-1 1.6-.9 2.5 1 .1 2-.5 2.6-1.2.6-.8 1-1.7.8-2.6Z" />
@@ -79,11 +93,11 @@
             </a>
           </div>
 
-          <div class="mobile-hero-preview" aria-hidden="true">
+          <div class="mobile-hero-preview" aria-hidden="true" data-animate="scale-in">
             <img src="assets/screens/iphone-home.png" alt="" />
           </div>
 
-          <dl class="hero-stats" aria-label="נקודות עיקריות">
+          <dl class="hero-stats" aria-label="נקודות עיקריות" data-animate="fade-up">
             <div>
               <dt>חיפוש</dt>
               <dd>לפי זמן, קושי וקטגוריה</dd>
@@ -101,11 +115,17 @@
       </section>
 
       <section id="screens" class="screen-strip" aria-labelledby="screens-title">
-        <div class="shell section-heading">
+        <div class="shell section-heading" data-animate="fade-up">
           <p class="section-label">החוויה באפליקציה</p>
           <h2 id="screens-title">מהרעיון למתכון, ומהמתכון לקנייה.</h2>
         </div>
-        <div class="screens-row" aria-label="צילומי מסך מהאפליקציה">
+        <div class="screens-stage" aria-label="צילומי מסך מהאפליקציה">
+          <div class="screens-copy" data-animate="fade-up">
+            <p class="section-label">מסכי מוצר אמיתיים</p>
+            <h3>כל מסך בנוי סביב פעולה אחת ברורה.</h3>
+            <p>גלילה קצרה מציגה את המסכים המרכזיים: השראה, חיפוש, ורשימת קניות.</p>
+          </div>
+          <div class="screens-row" data-screens-row>
           <figure class="screen-card screen-card-large">
             <img src="assets/screens/iphone-home.png" alt="מסך הבית של Glutty by Mor" />
             <figcaption>השראה יומית ומתכונים מומלצים</figcaption>
@@ -118,18 +138,19 @@
             <img src="assets/screens/iphone-shopping.png" alt="רשימת קניות לפי מתכונים" />
             <figcaption>רשימת קניות שנבנית סביב המתכונים</figcaption>
           </figure>
+          </div>
         </div>
       </section>
 
       <section id="features" class="features-section">
         <div class="shell">
-          <div class="section-heading centered">
+          <div class="section-heading centered" data-animate="fade-up">
             <p class="section-label">יכולות מרכזיות</p>
             <h2>כלים קטנים שהופכים בישול ללא גלוטן להרבה יותר פשוט.</h2>
           </div>
 
           <div class="feature-grid">
-            <article class="feature-card">
+            <article class="feature-card" data-animate="card">
               <span class="feature-icon">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
@@ -138,7 +159,7 @@
               <h3>חיפוש מדויק</h3>
               <p>מצאו מתכון לפי שם, רכיב, זמן הכנה, רמת קושי, קטגוריה ודירוג.</p>
             </article>
-            <article class="feature-card">
+            <article class="feature-card" data-animate="card">
               <span class="feature-icon feature-icon-blush">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19.5 12.7 12 20l-7.5-7.3A5 5 0 0 1 12 6a5 5 0 0 1 7.5 6.7Z" />
@@ -147,7 +168,7 @@
               <h3>מועדפים אישיים</h3>
               <p>שמרו מתכונים שאהבתם וחזרו אליהם במהירות לפני האפייה או הבישול.</p>
             </article>
-            <article class="feature-card">
+            <article class="feature-card" data-animate="card">
               <span class="feature-icon feature-icon-gold">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M6 8h12l-1.2 11H7.2L6 8Zm3-3 3 3 3-3M9 12v3m6-3v3" />
@@ -156,7 +177,7 @@
               <h3>רשימת קניות חכמה</h3>
               <p>בחרו מתכונים, התאימו כמויות וסמנו מוצרים תוך כדי קנייה.</p>
             </article>
-            <article class="feature-card">
+            <article class="feature-card" data-animate="card">
               <span class="feature-icon feature-icon-mint">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 3c3.7 0 7 3.2 7 7.3 0 5.5-7 10.7-7 10.7S5 15.8 5 10.3C5 6.2 8.3 3 12 3Z" />
@@ -172,7 +193,7 @@
 
       <section class="how-section" aria-labelledby="how-title">
         <div class="shell how-layout">
-          <div>
+          <div data-animate="fade-up">
             <p class="section-label">זרימה פשוטה</p>
             <h2 id="how-title">פותחים, בוחרים, מבשלים.</h2>
             <p>
@@ -181,17 +202,17 @@
             </p>
           </div>
           <ol class="timeline">
-            <li>
+            <li data-animate="timeline">
               <span>01</span>
               <strong>מגלים מתכון</strong>
               <p>מסך הבית והחיפוש מציפים רעיונות מותאמים ללא גלוטן.</p>
             </li>
-            <li>
+            <li data-animate="timeline">
               <span>02</span>
               <strong>בודקים לפני שמכינים</strong>
               <p>רואים מנות, זמן, דירוגים ורכיבים בצורה ברורה.</p>
             </li>
-            <li>
+            <li data-animate="timeline">
               <span>03</span>
               <strong>יוצאים לקניות</strong>
               <p>רשימת הקניות מתעדכנת לפי המתכונים והכמויות שבחרתם.</p>
@@ -201,7 +222,7 @@
       </section>
 
       <section id="trust" class="trust-section">
-        <div class="shell trust-panel">
+        <div class="shell trust-panel" data-animate="scale-in">
           <div class="trust-copy">
             <p class="section-label">מוכן לחנות</p>
             <h2>פרטיות, תמיכה וכללי קהילה במקום ברור אחד.</h2>
@@ -228,7 +249,7 @@
       </section>
 
       <section class="final-cta" aria-labelledby="final-title">
-        <div class="shell final-content">
+        <div class="shell final-content" data-animate="fade-up">
           <h2 id="final-title">Glutty by Mor מחכה לכם במטבח.</h2>
           <p>התחילו עם מתכון אחד, שמרו את מה שאהבתם, והפכו את הקניות למסודרות יותר.</p>
           <div class="hero-actions">
@@ -260,5 +281,8 @@
         </div>
       </div>
     </footer>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
