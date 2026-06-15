@@ -6,146 +6,252 @@
     <title>Glutty by Mor | מתכונים ללא גלוטן</title>
     <meta
       name="description"
-      content="Glutty by Mor מרכזת מתכונים ללא גלוטן, חיפוש חכם, שמירת מועדפים ורשימות קניות באפליקציה עברית ונוחה."
+      content="Glutty by Mor היא אפליקציה עברית למתכונים ללא גלוטן, חיפוש חכם, מועדפים, דירוגים ורשימות קניות."
     />
+    <meta property="og:title" content="Glutty by Mor" />
+    <meta property="og:description" content="עולם של מתכונים ללא גלוטן, בעברית ובחוויית מובייל נעימה." />
+    <meta property="og:image" content="assets/screens/iphone-home.png" />
+    <meta name="theme-color" content="#31422c" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="favicon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="container">
-      <nav class="nav" aria-label="ניווט ראשי">
-        <a class="brand" href="index.html" aria-label="Glutty by Mor">
-          <img class="brand-icon" src="assets/brand/app-icon.png" alt="" />
-          <img class="brand-logo" src="assets/brand/logo.png" alt="Glutty by Mor" />
+    <a class="skip-link" href="#main">דלגו לתוכן</a>
+
+    <header class="site-header">
+      <nav class="nav shell" aria-label="ניווט ראשי">
+        <a class="brand" href="index.html" aria-label="Glutty by Mor - דף הבית">
+          <img class="brand-mark" src="assets/brand/app-icon.png" alt="" width="52" height="52" />
+          <img class="brand-logo" src="assets/brand/logo.png" alt="Glutty by Mor" width="156" height="62" />
         </a>
-        <div class="nav-links">
-          <a href="#how">איך זה עובד</a>
+        <div class="nav-links" aria-label="קישורי אתר">
+          <a href="#screens">מסכים</a>
           <a href="#features">יכולות</a>
-          <a href="privacy.html">פרטיות</a>
+          <a href="#trust">אמון</a>
           <a href="support.html">תמיכה</a>
         </div>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6780252320" target="_blank" rel="noopener">
+          <span>להורדה</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" />
+          </svg>
+        </a>
       </nav>
     </header>
 
-    <main>
-      <section class="container hero">
-        <div>
-          <span class="eyebrow">✦ מתכונים ללא גלוטן, בעברית</span>
-          <h1>עולם של טעמים ללא גלוטן, ממש כאן.</h1>
-          <p>
-            Glutty by Mor עוזרת למצוא, לשמור ולבשל מתכונים מותאמים ללא גלוטן, עם חיפוש נוח,
-            דירוגים, תמונות קהילה ורשימות קניות מסודרות.
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true">
+          <img class="hero-shot hero-shot-main" src="assets/screens/iphone-home.png" alt="" />
+          <img class="hero-shot hero-shot-alt" src="assets/screens/iphone-shopping.png" alt="" />
+          <div class="hero-wash"></div>
+        </div>
+
+        <div class="shell hero-content">
+          <p class="kicker">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3c1.7 3.8 3.9 6 8 7-4.1 1-6.3 3.2-8 7-1.7-3.8-3.9-6-8-7 4.1-1 6.3-3.2 8-7Z" />
+            </svg>
+            מתכונים ללא גלוטן, בעברית
           </p>
-          <div class="store-buttons" aria-label="קישורי הורדה">
-            <a class="store-button" href="https://apps.apple.com/app/id6780252320" target="_blank" rel="noopener">
-              <span class="store-icon"></span>
-              <span><small>להורדה ב</small><strong>App Store</strong></span>
+          <h1 id="hero-title">Glutty by Mor</h1>
+          <p class="hero-lede">
+            אפליקציה יפה ונוחה למציאת מתכונים ללא גלוטן, שמירת מועדפים, דירוגים, תמונות קהילה
+            ורשימות קניות שמתאימות למתכונים שבחרתם.
+          </p>
+          <div class="hero-actions" aria-label="קישורי הורדה">
+            <a class="store-button store-button-primary" href="https://apps.apple.com/app/id6780252320" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16.5 3.5c-.9.1-1.9.6-2.5 1.3-.6.7-1 1.6-.9 2.5 1 .1 2-.5 2.6-1.2.6-.8 1-1.7.8-2.6Z" />
+                <path d="M19.2 16.8c-.5 1.1-.8 1.6-1.5 2.6-1 1.4-2.4 3.1-4.1 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-3.9 1c-1.7 0-3-1.5-4-2.9-2.8-4.1-3.1-8.8-1.4-11.3 1.2-1.8 3-2.8 4.7-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.5 0 3.1.8 4.3 2.2-3.8 2.1-3.2 7.5 1 9.1Z" />
+              </svg>
+              <span><small>זמינה ב</small><strong>App Store</strong></span>
             </a>
-            <a
-              class="store-button secondary"
-              href="https://play.google.com/store/apps/details?id=com.mor.glutenfreerecipes"
-              target="_blank"
-              rel="noopener"
-            >
-              <span class="store-icon">▶</span>
+            <a class="store-button" href="https://play.google.com/store/apps/details?id=com.mor.glutenfreerecipes" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 4.5v15l13-7.5L5 4.5Z" />
+              </svg>
               <span><small>בקרוב גם ב</small><strong>Google Play</strong></span>
             </a>
           </div>
-        </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="phone-card">
+          <div class="mobile-hero-preview" aria-hidden="true">
             <img src="assets/screens/iphone-home.png" alt="" />
           </div>
-          <div class="ipad-card">
-            <img src="assets/screens/ipad-home.png" alt="" />
+
+          <dl class="hero-stats" aria-label="נקודות עיקריות">
+            <div>
+              <dt>חיפוש</dt>
+              <dd>לפי זמן, קושי וקטגוריה</dd>
+            </div>
+            <div>
+              <dt>קהילה</dt>
+              <dd>דירוגים, תגובות ותמונות</dd>
+            </div>
+            <div>
+              <dt>קניות</dt>
+              <dd>רשימות לפי מתכונים</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="screens" class="screen-strip" aria-labelledby="screens-title">
+        <div class="shell section-heading">
+          <p class="section-label">החוויה באפליקציה</p>
+          <h2 id="screens-title">מהרעיון למתכון, ומהמתכון לקנייה.</h2>
+        </div>
+        <div class="screens-row" aria-label="צילומי מסך מהאפליקציה">
+          <figure class="screen-card screen-card-large">
+            <img src="assets/screens/iphone-home.png" alt="מסך הבית של Glutty by Mor" />
+            <figcaption>השראה יומית ומתכונים מומלצים</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/screens/iphone-search.png" alt="מסך חיפוש מתכונים" />
+            <figcaption>חיפוש וסינון לפי מה שחשוב לכם</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/screens/iphone-shopping.png" alt="רשימת קניות לפי מתכונים" />
+            <figcaption>רשימת קניות שנבנית סביב המתכונים</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="features" class="features-section">
+        <div class="shell">
+          <div class="section-heading centered">
+            <p class="section-label">יכולות מרכזיות</p>
+            <h2>כלים קטנים שהופכים בישול ללא גלוטן להרבה יותר פשוט.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                </svg>
+              </span>
+              <h3>חיפוש מדויק</h3>
+              <p>מצאו מתכון לפי שם, רכיב, זמן הכנה, רמת קושי, קטגוריה ודירוג.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon feature-icon-blush">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19.5 12.7 12 20l-7.5-7.3A5 5 0 0 1 12 6a5 5 0 0 1 7.5 6.7Z" />
+                </svg>
+              </span>
+              <h3>מועדפים אישיים</h3>
+              <p>שמרו מתכונים שאהבתם וחזרו אליהם במהירות לפני האפייה או הבישול.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon feature-icon-gold">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 8h12l-1.2 11H7.2L6 8Zm3-3 3 3 3-3M9 12v3m6-3v3" />
+                </svg>
+              </span>
+              <h3>רשימת קניות חכמה</h3>
+              <p>בחרו מתכונים, התאימו כמויות וסמנו מוצרים תוך כדי קנייה.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon feature-icon-mint">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3c3.7 0 7 3.2 7 7.3 0 5.5-7 10.7-7 10.7S5 15.8 5 10.3C5 6.2 8.3 3 12 3Z" />
+                  <path d="M9.5 10.5h5M12 8v5" />
+                </svg>
+              </span>
+              <h3>קהילה מנוהלת</h3>
+              <p>דירוגים, תגובות ותמונות משתמשים עם אפשרות דיווח וניהול תוכן.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section id="how" class="container section">
-        <div class="section-title">
-          <h2>בישול ללא גלוטן, פשוט כמו לפתוח מתכון</h2>
-          <p>חוויה נעימה ומהירה מהרעיון ועד רשימת הקניות.</p>
-        </div>
-        <div class="steps">
-          <article class="step">
-            <div class="step-number">01</div>
-            <h3>מחפשים לפי מה שמתאים לכם</h3>
-            <p>סננו לפי קטגוריה, זמן הכנה, רמת קושי ודירוג כדי למצוא מתכון מדויק.</p>
-          </article>
-          <article class="step">
-            <div class="step-number">02</div>
-            <h3>פותחים מתכון ברור ומסודר</h3>
-            <p>ראו רכיבים, מנות, דירוגים, תמונות והוראות הכנה במקום אחד.</p>
-          </article>
-          <article class="step">
-            <div class="step-number">03</div>
-            <h3>שומרים, מדרגים ומכינים</h3>
-            <p>הוסיפו למועדפים, בנו רשימת קניות ושתפו תמונות של התוצאה.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="features" class="container section">
-        <div class="section-title">
-          <h2>כל מה שצריך לאפייה ובישול ללא גלוטן</h2>
-          <p>כלים שימושיים שמקצרים את הדרך מהמסך למטבח.</p>
-        </div>
-        <div class="features">
-          <article class="feature">
-            <div class="feature-icon">⌕</div>
-            <h3>חיפוש חכם</h3>
-            <p>מציאת מתכונים לפי שם, רכיב, קטגוריה, זמן הכנה ודירוג.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon">♡</div>
-            <h3>מועדפים אישיים</h3>
-            <p>שומרים מתכונים שאהבתם וחוזרים אליהם במהירות.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon">🧺</div>
-            <h3>רשימת קניות</h3>
-            <p>בחירת מתכונים, התאמת כמויות וסימון מוצרים בזמן הקנייה.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon">★</div>
-            <h3>דירוגים וקהילה</h3>
-            <p>תגובות, דירוגים ותמונות של משתמשים שעוזרים לבחור בביטחון.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon">✓</div>
-            <h3>מותאם לרגישות</h3>
-            <p>מידע ברור שמסייע לבשל בזהירות לפי הצרכים האישיים שלכם.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon">⚑</div>
-            <h3>ניהול ודיווח</h3>
-            <p>אפשרות לדווח על תוכן וקהילה מנוהלת כדי לשמור על חוויה בטוחה.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="container section">
-        <div class="story">
+      <section class="how-section" aria-labelledby="how-title">
+        <div class="shell how-layout">
           <div>
-            <h2>נבנתה עבור מי שרוצה ליהנות מאוכל בלי להתפשר.</h2>
+            <p class="section-label">זרימה פשוטה</p>
+            <h2 id="how-title">פותחים, בוחרים, מבשלים.</h2>
             <p>
-              Glutty by Mor נולדה מתוך צורך אמיתי לרכז מתכונים, השראה וכלים שימושיים
-              לחיים ללא גלוטן, בצורה יפה, עברית ונוחה לשימוש יומיומי.
+              העמודים באפליקציה בנויים סביב הפעולות היומיומיות: למצוא רעיון, לבדוק רכיבים,
+              לשמור למועדפים ולהכין רשימת קניות בלי להעתיק ידנית.
             </p>
           </div>
-          <img src="assets/screens/iphone-shopping.png" alt="רשימת קניות באפליקציית Glutty by Mor" />
+          <ol class="timeline">
+            <li>
+              <span>01</span>
+              <strong>מגלים מתכון</strong>
+              <p>מסך הבית והחיפוש מציפים רעיונות מותאמים ללא גלוטן.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <strong>בודקים לפני שמכינים</strong>
+              <p>רואים מנות, זמן, דירוגים ורכיבים בצורה ברורה.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>יוצאים לקניות</strong>
+              <p>רשימת הקניות מתעדכנת לפי המתכונים והכמויות שבחרתם.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="trust" class="trust-section">
+        <div class="shell trust-panel">
+          <div class="trust-copy">
+            <p class="section-label">מוכן לחנות</p>
+            <h2>פרטיות, תמיכה וכללי קהילה במקום ברור אחד.</h2>
+            <p>
+              האתר כולל את העמודים שאפל דורשת, עם גישה ישירה למדיניות פרטיות, תמיכה
+              ותנאי שימוש וקהילה.
+            </p>
+          </div>
+          <div class="trust-links">
+            <a href="privacy.html">
+              <span>מדיניות פרטיות</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" /><path d="M14 3v5h5M9 13h6M9 17h4" /></svg>
+            </a>
+            <a href="support.html">
+              <span>תמיכה</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 16 0v4a3 3 0 0 1-3 3h-2" /><path d="M4 12v3a2 2 0 0 0 2 2h1v-7H6a2 2 0 0 0-2 2Zm16 0v3a2 2 0 0 1-2 2h-1v-7h1a2 2 0 0 1 2 2Z" /></svg>
+            </a>
+            <a href="terms.html">
+              <span>תנאי שימוש וקהילה</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z" /><path d="m8.8 12.2 2.1 2.1 4.4-4.6" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="final-title">
+        <div class="shell final-content">
+          <h2 id="final-title">Glutty by Mor מחכה לכם במטבח.</h2>
+          <p>התחילו עם מתכון אחד, שמרו את מה שאהבתם, והפכו את הקניות למסודרות יותר.</p>
+          <div class="hero-actions">
+            <a class="store-button store-button-primary" href="https://apps.apple.com/app/id6780252320" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16.5 3.5c-.9.1-1.9.6-2.5 1.3-.6.7-1 1.6-.9 2.5 1 .1 2-.5 2.6-1.2.6-.8 1-1.7.8-2.6Z" />
+                <path d="M19.2 16.8c-.5 1.1-.8 1.6-1.5 2.6-1 1.4-2.4 3.1-4.1 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-3.9 1c-1.7 0-3-1.5-4-2.9-2.8-4.1-3.1-8.8-1.4-11.3 1.2-1.8 3-2.8 4.7-2.8 1.8 0 2.9 1 4.4 1 1.4 0 2.3-1 4.4-1 1.5 0 3.1.8 4.3 2.2-3.8 2.1-3.2 7.5 1 9.1Z" />
+              </svg>
+              <span><small>זמינה ב</small><strong>App Store</strong></span>
+            </a>
+            <a class="store-button" href="https://play.google.com/store/apps/details?id=com.mor.glutenfreerecipes" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 4.5v15l13-7.5L5 4.5Z" />
+              </svg>
+              <span><small>בקרוב גם ב</small><strong>Google Play</strong></span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container footer-inner">
+      <div class="shell footer-inner">
         <span>© 2026 Glutty by Mor</span>
         <div class="footer-links">
           <a href="privacy.html">מדיניות פרטיות</a>
